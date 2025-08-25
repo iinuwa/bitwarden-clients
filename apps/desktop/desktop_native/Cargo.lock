@@ -923,7 +923,9 @@ dependencies = [
  "autotype",
  "base64",
  "desktop_core",
+ "futures",
  "hex",
+ "linux_provider",
  "log",
  "napi",
  "napi-build",
@@ -1709,6 +1711,19 @@ name = "linux-raw-sys"
 version = "0.9.4"
 source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "cd945864f07fe9f5371a27ad7b52a172b4b499999f1d97574c9fa68373937e12"
+
+[[package]]
+name = "linux_provider"
+version = "0.0.0"
+dependencies = [
+ "desktop_core",
+ "futures",
+ "log",
+ "serde",
+ "serde_json",
+ "tokio",
+ "tokio-util",
+]
 
 [[package]]
 name = "litemap"

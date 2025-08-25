@@ -28,6 +28,10 @@ tokio = { workspace = true }
 tokio-util = { workspace = true }
 tokio-stream = { workspace = true }
 
+[target.'cfg(target_os = "linux")'.dependencies]
+linux_provider = { path = "../linux_provider" }
+futures = { workspace = true }
+
 [target.'cfg(windows)'.dependencies]
 windows-registry = { workspace = true }
 windows_plugin_authenticator = { path = "../windows_plugin_authenticator" }

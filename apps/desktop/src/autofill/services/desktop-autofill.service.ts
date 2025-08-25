@@ -56,8 +56,9 @@ export class DesktopAutofillService implements OnDestroy {
   ) {}
 
   async init() {
+    this.logService.debug("Starting desktop autofill service");
     this.configService
-      .getFeatureFlag$(FeatureFlag.MacOsNativeCredentialSync)
+      .getFeatureFlag$(FeatureFlag.LinuxNativeCredentialSync)
       .pipe(
         distinctUntilChanged(),
         switchMap((enabled) => {
@@ -84,6 +85,7 @@ export class DesktopAutofillService implements OnDestroy {
 
   /** Give metadata about all available credentials in the users vault */
   async sync(cipherViews: CipherView[]) {
+    this.logService.debug("Trying to sync autofill credentials");
     const status = await this.status();
     if (status.type === "error") {
       return this.logService.error("Error getting autofill status", status.error);
