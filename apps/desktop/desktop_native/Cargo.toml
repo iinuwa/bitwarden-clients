@@ -6,7 +6,7 @@ members = [
     "biometric",
     "bitwarden_chromium_import_helper",
     "chromium_importer",
-    "core",
+    "core", "linux_plugin_authenticator",
     "napi",
     "process_isolation",
     "proxy",

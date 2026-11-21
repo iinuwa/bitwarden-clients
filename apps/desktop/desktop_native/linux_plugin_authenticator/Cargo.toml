@@ -1,0 +1,20 @@
+[package]
+name = "linux_plugin_authenticator"
+version.workspace = true
+license.workspace = true
+edition.workspace = true
+publish.workspace = true
+
+[dependencies]
+ashpd = { workspace = true, features = ["open_uri"] }
+autofill_provider = { path = "../autofill_provider" }
+coset = "0.4.2"
+passkey-types = "0.6.0"
+serde.workspace = true
+serde_json.workspace = true
+serde_with = { workspace = true, features = ["base64"] }
+tracing.workspace = true
+zbus.workspace = true
+
+[lints]
+workspace = true
